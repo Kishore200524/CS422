@@ -1,0 +1,102 @@
+============================================================
+Part A Analysis Results:
+------------------------------------------------------------
+Total Instructions (icount)      : 510714
+Total Instructions (post-ff)     : 510714
+Total Bucket Counts (17 buckets) : 683888
+------------------------------------------------------------
+Instruction Type              Count          Percentage
+------------------------------------------------------------
+Loads                         124139         18.151949     %
+Stores                        49337          7.214193      %
+NOPs                          114            0.016669      %
+Direct Calls                  2169           0.317157      %
+Indirect Calls                161            0.023542      %
+Returns                       2325           0.339968      %
+Unconditional Branches        2921           0.427117      %
+Conditional Branches          98404          14.388906     %
+Logical Operations            40961          5.989431      %
+Rotate & Shift                10313          1.507995      %
+Flag Operations               0              0.000000      %
+Vector Instructions           201            0.029391      %
+Conditional Moves             358            0.052348      %
+MMX & SSE Instructions        3553           0.519530      %
+System Calls                  53             0.007750      %
+Floating-Point                0              0.000000      %
+Others                        348879         51.014055     %
+============================================================
+Part B Analysis Results:
+Estimated Total Cycles = 1204618
+CPI = 2.358694
+============================================================
+Part C Analysis Results:
+------------------------------------------------------------
+Instruction Footprint Blocks      = 3431
+Instruction Footprint (bytes)     = 109792
+Data Footprint Blocks             = 26407
+Data Footprint (bytes)            = 845024
+Single-chunk Instr Accesses       = 470066  (92.0409%)
+Multi-chunk  Instr Accesses       = 40648  (7.9591%)
+Single-chunk Data  Accesses       = 171531  (99.8028%)
+Multi-chunk  Data  Accesses       = 339  (0.1972%)
+============================================================
+Part D Analysis Results:
+------------------------------------------------------------
+D1 - Instruction Size Results:
+  1 : 10083
+  2 : 98773
+  3 : 180719
+  4 : 131719
+  5 : 15906
+  6 : 44580
+  7 : 24559
+  8 : 2988
+  9 : 567
+  10 : 436
+  11 : 341
+  12 : 43
+
+D2 - Instruction Operand Count Results:
+  0 : 168
+  1 : 1502
+  2 : 184972
+  3 : 299232
+  4 : 22084
+  5 : 2756
+
+D3 - Register Read Operands Results:
+  0 : 2875
+  1 : 247338
+  2 : 259320
+  3 : 755
+  4 : 426
+
+D4 - Register Write Operands Results:
+  0 : 37966
+  1 : 353922
+  2 : 118414
+  3 : 288
+  4 : 124
+
+D5 - Memory Operand Count Results:
+  0 : 339372
+  1 : 168604
+  2 : 2436
+
+D6 - Memory Read Operand Count Results:
+  0 : 386273
+  1 : 124139
+
+D7 - Memory Write Operand Count Results:
+  0 : 461075
+  1 : 49337
+
+D8 - Max bytes touched by a memory instruction  : 32
+D8 - Avg bytes touched by a memory instruction  : 6.602216
+D9 - Max immediate value                        : 2147483647
+D9 - Min immediate value                        : -2147483648
+D10 - Max displacement in memory addressing     : 4569653
+D10 - Min displacement in memory addressing     : -139753
+------------------------------------------------------------
+Time taken : 14.744766 seconds.
+============================================================
